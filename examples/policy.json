@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "max_age_seconds": 7200,
+  "max_skew_seconds": 300,
+  "deny_unlisted": true,
+  "contracts": [
+    {
+      "prefix": "192.0.2.0/24",
+      "allowed_origins": [
+        64496
+      ],
+      "required": true,
+      "require_valid": true
+    },
+    {
+      "prefix": "198.51.100.0/24",
+      "allowed_origins": [
+        64497
+      ],
+      "required": true,
+      "require_valid": true
+    },
+    {
+      "prefix": "2001:db8:1::/48",
+      "allowed_origins": [
+        64498
+      ],
+      "required": true,
+      "require_valid": true
+    }
+  ]
+}
